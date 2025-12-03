@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "485967060332",
+    "project_id": "civicapp-5bce5",
+    "storage_bucket": "civicapp-5bce5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485967060332:android:4e03cdc0071821ab882749",
+        "android_client_info": {
+          "package_name": "com.example.civicapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBukHA82W5x4d_mQvuGClBzCaGgHpexAsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485967060332:android:c23af07d3409c78f882749",
+        "android_client_info": {
+          "package_name": "com.example.civicapp2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBukHA82W5x4d_mQvuGClBzCaGgHpexAsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
